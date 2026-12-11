@@ -9,6 +9,7 @@ Cowsay Changelog
   - Add "chami" SUSE chameleon cow.
   - Add "sans" Undertale cow.
   - Add "bill" Bill the Cipher cow.
+  - Add "poop" cow.
 - Expand and update documentation about licensing.
 - Enable reproducible man page builds.
 - Minor things.
